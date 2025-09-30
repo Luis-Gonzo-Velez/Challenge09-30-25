@@ -110,7 +110,7 @@ button:focus {
     min-height: 3em;
   }
   .card > button {
-    width: 100%;
+    width: 50%;
   }
 }
 
